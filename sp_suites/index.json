@@ -1,68 +1,77 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T10:11:05Z",
+  "generated": "2026-12-28T01:49:17Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
       "label": "\u5e94\u7528\u5546\u5e97",
-      "versionName": "1.0.1",
-      "versionCode": 2,
-      "file": "sp.baojun.launcher.v1.0.1.2.apk",
-      "size": 70463,
-      "sha256": "6210714e621b26d5c8311b8f32799d01858115b5c901da6bc1775987b792fa57"
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "file": "sp.baojun.launcher.v1.0.2.3.apk",
+      "size": 103231,
+      "sha256": "8dabd4da48dc5acf6478fb290acb1864b1e0ef3d8ef7081c49b611d0c8e4388f"
     },
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.6",
-      "versionCode": 653,
-      "file": "sp.baojun.kit.v1.5.6.653.apk",
-      "size": 4391568,
-      "sha256": "df1022fad2287aaab2d401348ce55ea3a40d389a22b6b0eb87b70cde72ae347c"
+      "versionName": "1.5.35",
+      "versionCode": 682,
+      "file": "sp.baojun.kit.v1.5.35.682.apk",
+      "size": 4412189,
+      "sha256": "27b91b9fe3e3ddb0e5e7886a655a5fbe80e70b5ee8d7f79d9b79382f4fcf674a"
     },
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.1",
-      "versionCode": 67,
-      "file": "sp.files.v1.2.1.67.apk",
-      "size": 280109,
-      "sha256": "6356116ffcee157b996329b348904bd73c4c0d93182478372ab78a0c5628dd94"
+      "versionName": "1.2.11",
+      "versionCode": 77,
+      "file": "sp.files.v1.2.11.77.apk",
+      "size": 317114,
+      "sha256": "97a03b9dcd8d61351d5c27310dede26c3a8e8ee8902a0354f39e104cc55631a2"
+    },
+    {
+      "package": "com.sp.kb",
+      "label": "SP KB",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "file": "sp.kb.v1.0.0.1.apk",
+      "size": 497614,
+      "sha256": "2465db7426111258260952b7acbbf7954e483f75626980799ed6872c1deb5ee9"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.5",
-      "versionCode": 217,
-      "file": "sp.map.v1.3.5.217.apk",
-      "size": 2594329,
-      "sha256": "35703d4ade6144c13fc82f0829a76c647cf145af3a8993e254d0fafd399c1c4b"
+      "versionName": "1.3.35",
+      "versionCode": 247,
+      "file": "sp.map.v1.3.35.247.apk",
+      "size": 11698990,
+      "sha256": "b457aedf24d2f4de581219e5b7469d15e26bc38e39a821383d586c24a79cd1ba"
     },
     {
       "package": "com.sp.media",
       "label": "SP Media",
-      "versionName": "1.2.1",
-      "versionCode": 71,
-      "file": "sp.media.v1.2.1.71.apk",
-      "size": 981248,
-      "sha256": "ab527ded0c045cf76223824a6cf79ca228af907dfe6d6f3c39a1d217b82149a0"
+      "versionName": "1.2.9",
+      "versionCode": 79,
+      "file": "sp.media.v1.2.9.79.apk",
+      "size": 1005965,
+      "sha256": "c4d97462c4abb56777cf6a8152320ecd084a88f2fb365687b1e4ea3f941ed592"
     },
     {
       "package": "com.sp.store",
       "label": "SP Store",
-      "versionName": "1.2.2",
-      "versionCode": 84,
-      "file": "sp.store.v1.2.2.84.apk",
-      "size": 226865,
-      "sha256": "6452846f2c0275e7de36c6109172f13b270745fa11fd7d4476ad10f5e507e170"
+      "versionName": "1.2.12",
+      "versionCode": 94,
+      "file": "sp.store.v1.2.12.94.apk",
+      "size": 251582,
+      "sha256": "f890d4bedd36e82b626ea0094b9df96a4f040d2239e457e7a114afabc8d238eb"
     }
   ],
   "broker": {
-    "version": "1.5.26",
-    "build": 353,
+    "version": "1.5.47",
+    "build": 374,
     "file": "sp-broker.jar",
-    "size": 282241,
-    "sha256": "6a03a491190f6b7754ebfc0bebd128fdc2457ff156e2fd0ce2adae5db391f21b"
+    "size": 292024,
+    "sha256": "62e0aa5178cd023321335621eecb9fb1ecece9cfb38bde34977b09533c44be6a"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -114,8 +123,8 @@
         "id": "c857",
         "name": "Deepal S05",
         "file": "welcomecar/c857.zip",
-        "sha256": "6083d548739fb90953c4afac6f4bf859c2a1e7fb3bd465e93ebf0ee6ef8b2db5",
-        "size": 12453269,
+        "sha256": "5d0510afb25783a40fbfcd63fcc45de9230883465139688de4a555450adf72c3",
+        "size": 48470511,
         "preview": "welcomecar/c857.png",
         "preview_sha256": "2fa80466d8e6f152ff91313cb029545a88ab346e045f74f09e0fc989bc64fbe1"
       },
@@ -123,8 +132,8 @@
         "id": "e11",
         "name": "Avatr 11",
         "file": "welcomecar/e11.zip",
-        "sha256": "50bc9cb1b67cf6222e2ccd22363278cd2fb1d3f46be135f63ee0fa02e5b2ff7a",
-        "size": 11535175,
+        "sha256": "e10557d6879af817659e9f3f20e3545e69292932d607584d77c51a069019dc16",
+        "size": 48937871,
         "preview": "welcomecar/e11.png",
         "preview_sha256": "ba9feaa803d2038b8ac0a27a65ec3f7213dade9bd176ef37001ae40010570a57"
       },
@@ -132,8 +141,8 @@
         "id": "e12",
         "name": "Avatr 12",
         "file": "welcomecar/e12.zip",
-        "sha256": "e024a760bd72e6dfd161bbc9be76b80a4abda58adb2b1f8d830a55d756bd3d6a",
-        "size": 10449650,
+        "sha256": "ad1cf6468ef1424d98ca15dd14f0c5bfd540026453482b7791b250ee364e29aa",
+        "size": 42529476,
         "preview": "welcomecar/e12.png",
         "preview_sha256": "d1c8c0eb2288472d622fbfddcec02ddd3ca66605fea8dd6001f36453748f6f8b"
       },
@@ -141,8 +150,8 @@
         "id": "e15",
         "name": "Avatr 07",
         "file": "welcomecar/e15.zip",
-        "sha256": "8e3d89e3559339285a14922b8971bfc1ce4b1d248af631bc205059bea99a6048",
-        "size": 10586483,
+        "sha256": "686d253e5c3dc97c662b16a785b2e4f79a7c2830fc4a461daf74116e4f336549",
+        "size": 43973241,
         "preview": "welcomecar/e15.png",
         "preview_sha256": "3c528eed3d5a4bb5ccc3e757746e7f5f676266140558b3c1b58cbc676569bcdf"
       }
@@ -1030,6 +1039,18 @@
   },
   "microg": [
     {
+      "package": "app.morphe.android.gms",
+      "label": "SP microG",
+      "versionName": "8.0.1.SP",
+      "versionCode": 255070354,
+      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
+      "hw": false,
+      "file": "app.morphe.android.gms.v255070354.sp.apk",
+      "url": "https://github.com/dsokpheang/sp_baojun_support/releases/download/microg/app.morphe.android.gms.v255070354.sp.apk",
+      "size": 47095626,
+      "sha256": "5838d61bc53de6dea6c395870882656509f39ba9ac59df19d394bfa3d30af9e0"
+    },
+    {
       "package": "app.revanced.android.gms",
       "label": "SP microG",
       "versionName": "7.6.2.SP.1",
@@ -1044,26 +1065,26 @@
     {
       "package": "com.android.vending",
       "label": "microG Companion HW",
-      "versionName": "0.3.18.40226-hw",
-      "versionCode": 84022636,
+      "versionName": "0.3.19.52225-hw",
+      "versionCode": 85222538,
       "signer": "9bd06727e62796c0130eb6dab39b73157451582cbd138e86c468acc395d14165",
       "hw": true,
-      "file": "com.android.vending.v84022636.nogapps.hw.apk",
-      "url": "https://github.com/dsokpheang/sp_baojun_support/releases/download/microg/com.android.vending.v84022636.nogapps.hw.apk",
-      "size": 4214195,
-      "sha256": "290a86f23e51cd9dabc3dd23270fa3251434b890c5a11825c728bf21abfe7969"
+      "file": "com.android.vending.v85222538.nogapps.hw.apk",
+      "url": "https://github.com/dsokpheang/sp_baojun_support/releases/download/microg/com.android.vending.v85222538.nogapps.hw.apk",
+      "size": 4222498,
+      "sha256": "56d50c95c1a6a75caacfd15b02f08ddd0c2e9f529657ce62ce206f37e7eea06b"
     },
     {
       "package": "com.google.android.gms",
       "label": "microG GmsCore HW",
-      "versionName": "0.3.18.252432-hw",
-      "versionCode": 252432036,
+      "versionName": "0.3.19.252432-hw",
+      "versionCode": 252432038,
       "signer": "9bd06727e62796c0130eb6dab39b73157451582cbd138e86c468acc395d14165",
       "hw": true,
-      "file": "com.google.android.gms.v252432036.nogapps.hw.apk",
-      "url": "https://github.com/dsokpheang/sp_baojun_support/releases/download/microg/com.google.android.gms.v252432036.nogapps.hw.apk",
-      "size": 95445667,
-      "sha256": "6707c9e124bd81c073d701028fcfe86ce6a6a444ddd1b33c46979bbafbb99959"
+      "file": "com.google.android.gms.v252432038.nogapps.hw.apk",
+      "url": "https://github.com/dsokpheang/sp_baojun_support/releases/download/microg/com.google.android.gms.v252432038.nogapps.hw.apk",
+      "size": 95578558,
+      "sha256": "f5f49b943ea281f531045faae65acc1b344d14ac4acf8940104dec66f98155f4"
     }
   ],
   "thirdparty": [
@@ -1088,41 +1109,65 @@
       "url": "https://drive.usercontent.google.com/download?id=1BFJY-4GFMQy1NEgyb4BKhX6nppnD3hlJ&export=download&confirm=t",
       "size": 83268311,
       "sha256": "d19372cca45b666e7f83c9d7bd72de3c42e6bbf21cc609f6cf91bfc6f2551e39"
+    }
+  ],
+  "thirdparty_mg8": [
+    {
+      "package": "app.morphe.android.apps.maps",
+      "label": "Morphe Maps",
+      "versionName": "26.33.02.961351034.SP.1",
+      "versionCode": 1068728558,
+      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
+      "file": "app.morphe.android.apps.maps.v1068728558.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1LvT3BRC3_BbrrOH8NdM2XMfRggw9HGAq&export=download&confirm=t",
+      "size": 151541630,
+      "sha256": "f4ceed3fe891fe268e412dd921a97162eaafe5626522149fe940f5c9688effd3"
+    },
+    {
+      "package": "app.morphe.android.apps.youtube.music",
+      "label": "Morphe YT Music",
+      "versionName": "9.35.54.SP.2",
+      "versionCode": 93554242,
+      "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
+      "file": "app.morphe.android.apps.youtube.music.v93554242.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1WM830MJE3IKog7evgVKtn_MP5eNAEzXT&export=download&confirm=t",
+      "size": 83059463,
+      "sha256": "974cfe6fd525762ef5d87a3c961d1582b4b0a34720a18a80c33f7ccfee4d2aee"
     },
     {
       "package": "app.morphe.android.youtube",
       "label": "Morphe YouTube",
-      "versionName": "21.35.448.SP",
-      "versionCode": 1561295329,
+      "versionName": "21.23.492.SP.20",
+      "versionCode": 1561177021,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561295329.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1-8kt_AJQfa6dhIElzxiQA7pWz-j-jytG&export=download&confirm=t",
-      "size": 116581392,
-      "sha256": "bc24d22999a4a5f389fef15e9a6b08a8c2051ee56248edd8f3f72eef95adc913"
+      "file": "app.morphe.android.youtube.v1561177021.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1zvalYQJsSgjGlSYgsVL-_GD2_nI0MW1R&export=download&confirm=t",
+      "size": 111840043,
+      "sha256": "55addb5e850cc9f8f150d4d9c5b5fe6a7b0439325b5e78c5612e55a1d6707f93"
     }
   ],
   "optional": [
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.2.2",
-      "versionCode": 93,
-      "file": "sp.carplay.v1.2.2.93.apk",
-      "size": 1932894,
-      "sha256": "e04f4d4d56a7d33e950bd054d579ee9292988e109ca970e56882949c9f9f9759"
+      "versionName": "1.3.1",
+      "versionCode": 104,
+      "file": "sp.carplay.v1.3.1.104.apk",
+      "size": 2365806,
+      "sha256": "a865238bc4cabf689e0611fe8658a91853c1fa3f38b1446ff9cf2a5e238d2da1"
     }
   ],
   "external": [
     {
       "package": "com.music.bitchord",
       "label": "BitChord",
-      "versionName": "1.11.1.SP.5",
-      "versionCode": 52,
+      "versionName": "1.12.SP.5",
+      "versionCode": 53,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "com.music.bitchord.v52.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1Cz783oqTiQStGc8nuZNOWbyFSWAU7ca6&export=download&confirm=t",
-      "size": 51476108,
-      "sha256": "b648c22c8f9f67079acc8e437cde4388f4f961d94c1891761a5bff44fd0c4bd8"
+      "file": "com.music.bitchord.v53.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1M7qClSQMVecbWrkBJ1vDdI_T0BZNq4Xe&export=download&confirm=t",
+      "size": 51258938,
+      "sha256": "842f54a86f38ef6af465d67706976e7eef2f2ee5a53caf97d35b7a5d9daf56a2"
     },
     {
       "package": "app.netmirror.newtv",
@@ -1131,7 +1176,7 @@
       "versionCode": 1,
       "signer": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
       "file": "app.netmirror.newtv.v1.apk",
-      "url": "https://drive.usercontent.google.com/download?id=18t4B2wBWk25XARgrP8yCs43KvI0kGHoD&export=download&confirm=t",
+      "url": "https://drive.usercontent.google.com/download?id=1b2OtwIWPPoIHfwnSH9b9NxLcpD1IOZze&export=download&confirm=t",
       "size": 60837005,
       "sha256": "e99229ea8d49b217ef59b6e20c31cbe3de0d0e297c679a98445044ba20ad0dba"
     }
