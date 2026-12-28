@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T01:49:17Z",
+  "generated": "2026-12-28T11:23:13Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
@@ -14,11 +14,11 @@
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.35",
-      "versionCode": 682,
-      "file": "sp.baojun.kit.v1.5.35.682.apk",
-      "size": 4412189,
-      "sha256": "27b91b9fe3e3ddb0e5e7886a655a5fbe80e70b5ee8d7f79d9b79382f4fcf674a"
+      "versionName": "1.5.40",
+      "versionCode": 687,
+      "file": "sp.baojun.kit.v1.5.40.687.apk",
+      "size": 4424477,
+      "sha256": "6dbec5f49137c9f79ab2f426074ebc9206cd9f27b6740940945146541f9acd04"
     },
     {
       "package": "com.sp.files",
@@ -32,11 +32,11 @@
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "file": "sp.kb.v1.0.0.1.apk",
-      "size": 497614,
-      "sha256": "2465db7426111258260952b7acbbf7954e483f75626980799ed6872c1deb5ee9"
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "file": "sp.kb.v1.0.2.3.apk",
+      "size": 501710,
+      "sha256": "ff581dc09277345f146b84f07eda877539ede00883225e3e83f1bbaac4fa7167"
     },
     {
       "package": "com.sp.map",
@@ -67,11 +67,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.47",
-    "build": 374,
+    "version": "1.5.51",
+    "build": 378,
     "file": "sp-broker.jar",
-    "size": 292024,
-    "sha256": "62e0aa5178cd023321335621eecb9fb1ecece9cfb38bde34977b09533c44be6a"
+    "size": 293493,
+    "sha256": "59f1204b11844ced5e2058a0ea63a1ccdbbe00534e95233b291e99c9af36f366"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
