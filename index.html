@@ -2,94 +2,49 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SP Baojun</title>
-<meta name="description" content="Support, privacy policy and releases for SP Baojun — tools for Baojun LingOS head units.">
-<link rel="stylesheet" href="assets/site.css">
+<meta name="description" content="Apps for Baojun LingOS head units.">
+<meta name="theme-color" content="#BFD0E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#26303F" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="assets/site.css?v=89e32bd5">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icon-16.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta property="og:title" content="SP Baojun">
-<meta property="og:description" content="Tools for Baojun LingOS head units — an app drawer that opens every app, and the SP Baojun Kit.">
+<meta property="og:description" content="Apps for Baojun LingOS head units.">
 <meta property="og:image" content="https://dsokpheang.github.io/sp_baojun_support/assets/icon-180.png">
 <meta property="og:type" content="website">
 </head>
 <body>
+<div class="stage" aria-hidden="true"></div>
 <div class="wrap">
-
-<header class="masthead">
-  <img src="assets/icon-96.png" alt="" width="36" height="36">
-  <div>
-    <div class="name">SP Baojun</div>
-    <div class="role">Baojun LingOS head-unit tools</div>
-  </div>
-  <nav>
-    <a href="support/">Support</a>
-    <a href="support/privacy.html">Privacy</a>
-    <a href="LICENSE">License</a>
-  </nav>
+<header>
+<a class="brand" href="./"><img src="assets/icon-96.png" alt="" width="34" height="34">SP Baojun</a>
+<nav aria-label="Site"><a href="support/">Support</a><a href="support/privacy.html">Privacy</a></nav>
 </header>
-
-<h1>Your apps, on your Baojun.</h1>
-<p class="lede">
-  Tools for Baojun head units running LingOS &mdash; open the apps you install,
-  keep them inside the screen, and reach the Android settings the car hides.
-</p>
-
-<section>
-  <h2>Software</h2>
-  <div class="rows">
-    <div class="row">
-      <h3>SP Baojun Kit <span>&mdash; on the car</span></h3>
-      <p>ADB on/off, a shortcut into engineering mode with the day's code, every
-         hidden Android settings page, and automatic updates for itself and the launcher.</p>
-    </div>
-    <div class="row">
-      <h3>应用商店 &middot; SP Baojun launcher <span>&mdash; on the car</span></h3>
-      <p>An app drawer the stock home screen can open. Tap any app to open it in a
-         window that fits between the car's bars; long-press for app info;
-         <em>Clear all</em> closes background apps.</p>
-    <div class="row">
-      <h3>SP Store <span>&mdash; on the car</span></h3>
-      <p>Search for an app, verify it and install it &mdash; plus install an APK already on
-         the car, and get PSP games for PPSSPP. Install method is picked automatically.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>Releases</h2>
-  <p>
-    SP Baojun Kit updates itself and the launcher from <a href="sp_suites/index.json">the release folder</a>.
-    Each file is checked against a published size and SHA&#8209;256 before it is installed,
-    so a partial or substituted download is refused.
-  </p>
-</section>
-
-<section>
-  <h2>Help</h2>
-  <p>
-    The <a href="support/">support page</a> covers installing, the home screen
-    forgetting apps after a restart, and apps hiding under the top bar.
-  </p>
-  <dl class="meta">
-    <div><dt>Email</dt><dd><a href="mailto:dsokpheang@gmail.com">dsokpheang@gmail.com</a></dd></div>
-    <div><dt>Phone</dt><dd>+855 16 466 669</dd></div>
-  </dl>
-</section>
-
-<footer class="colophon">
-  <p>
-    &copy; 2026 Sokpheang Duong. All rights reserved.
-    <a href="LICENSE">License</a> &middot;
-    <a href="support/privacy.html">Privacy</a>
-  </p>
-  <p>
-    Independent software. Not produced, endorsed or supported by Baojun, Wuling,
-    SAIC-GM-Wuling, or any vehicle manufacturer. All trademarks belong to their owners.
-  </p>
+<main>
+<div class="hero"><img src="assets/icon-180.png" alt="" width="88" height="88"><h1>Your apps, on your Baojun.</h1><p class="lead">Apps for head units running LingOS.</p></div>
+<h2>On the car</h2>
+<div class="card two">
+<div class="item"><h3>SP Baojun Kit</h3><p>Updates every app. ADB, engineering mode, hidden settings.</p></div>
+<div class="item"><h3>SP Launcher<span class="tag">应用商店</span></h3><p>Opens every app you install.</p></div>
+<div class="item"><h3>SP Store</h3><p>Find and install apps.</p></div>
+<div class="item"><h3>SP Map</h3><p>Map and navigation.</p></div>
+<div class="item"><h3>SP Media</h3><p>TV, radio and movies.</p></div>
+<div class="item"><h3>SP Files</h3><p>File manager and phone-to-car transfer.</p></div>
+<div class="item"><h3>SP KB</h3><p>Khmer and English keyboard.</p></div>
+<div class="item"><h3>SP CarPlay<span class="tag">Optional</span></h3><p>Apple CarPlay and Android Auto. One key per car.</p></div>
+</div>
+<h2>Updates</h2>
+<div class="card pad"><p>SP Baojun Kit updates every app, and checks each file before it installs.</p></div>
+<h2>Contact</h2>
+<div class="card pad"><div class="contact"><a class="pill" href="mailto:dsokpheang@gmail.com">dsokpheang@gmail.com</a><a class="act" href="tel:+85516466669">+855 16 466 669</a></div></div>
+</main>
+<footer>
+<p>© 2026 Sokpheang Duong. All rights reserved. <a href="LICENSE">License</a></p>
+<p>Independent software. Not made, endorsed or supported by Baojun, Wuling, SAIC-GM-Wuling or any vehicle manufacturer. All trademarks belong to their owners.</p>
 </footer>
-
 </div>
 </body>
 </html>
