@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T11:23:13Z",
+  "generated": "2026-12-29T01:29:02Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
@@ -14,11 +14,11 @@
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.40",
-      "versionCode": 687,
-      "file": "sp.baojun.kit.v1.5.40.687.apk",
-      "size": 4424477,
-      "sha256": "6dbec5f49137c9f79ab2f426074ebc9206cd9f27b6740940945146541f9acd04"
+      "versionName": "1.5.71",
+      "versionCode": 718,
+      "file": "sp.baojun.kit.v1.5.71.718.apk",
+      "size": 4485917,
+      "sha256": "ac333a7822c4f166e3046820320874276064f594336e2ad070a5b3c4fca9b1f3"
     },
     {
       "package": "com.sp.files",
@@ -32,20 +32,20 @@
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.2",
-      "versionCode": 3,
-      "file": "sp.kb.v1.0.2.3.apk",
-      "size": 501710,
-      "sha256": "ff581dc09277345f146b84f07eda877539ede00883225e3e83f1bbaac4fa7167"
+      "versionName": "1.0.11",
+      "versionCode": 12,
+      "file": "sp.kb.v1.0.11.12.apk",
+      "size": 509902,
+      "sha256": "4e9c4b85fa4dd85fae1551b1f2fd3c42fb358a747963d84750a514cfc236358f"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.35",
-      "versionCode": 247,
-      "file": "sp.map.v1.3.35.247.apk",
-      "size": 11698990,
-      "sha256": "b457aedf24d2f4de581219e5b7469d15e26bc38e39a821383d586c24a79cd1ba"
+      "versionName": "1.3.60",
+      "versionCode": 274,
+      "file": "sp.map.v1.3.60.274.apk",
+      "size": 11727662,
+      "sha256": "3b9714d5f957504cb0a8a0128b438092cde1759c5c291d3e1afb3aba85c27618"
     },
     {
       "package": "com.sp.media",
@@ -67,11 +67,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.51",
-    "build": 378,
+    "version": "1.5.53",
+    "build": 380,
     "file": "sp-broker.jar",
-    "size": 293493,
-    "sha256": "59f1204b11844ced5e2058a0ea63a1ccdbbe00534e95233b291e99c9af36f366"
+    "size": 293740,
+    "sha256": "e918e9f1c34af7ecf6e7b23bc15923c6ea240b0a580333b8f5729cce97ce2f1c"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1126,13 +1126,13 @@
     {
       "package": "app.morphe.android.apps.youtube.music",
       "label": "Morphe YT Music",
-      "versionName": "9.35.54.SP.2",
-      "versionCode": 93554242,
+      "versionName": "9.35.54.SP.4",
+      "versionCode": 93554244,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.youtube.music.v93554242.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1WM830MJE3IKog7evgVKtn_MP5eNAEzXT&export=download&confirm=t",
-      "size": 83059463,
-      "sha256": "974cfe6fd525762ef5d87a3c961d1582b4b0a34720a18a80c33f7ccfee4d2aee"
+      "file": "app.morphe.android.apps.youtube.music.v93554244.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1HeEk3Z-i1B5ccecKB4OCL9TzbVQ9D7E4&export=download&confirm=t",
+      "size": 83063607,
+      "sha256": "60d3c8c592c043f4ca5ba69c03afbfd3268ea85369fc64b3e18b5e989f475f38"
     },
     {
       "package": "app.morphe.android.youtube",
@@ -1150,11 +1150,11 @@
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.3.1",
-      "versionCode": 104,
-      "file": "sp.carplay.v1.3.1.104.apk",
-      "size": 2365806,
-      "sha256": "a865238bc4cabf689e0611fe8658a91853c1fa3f38b1446ff9cf2a5e238d2da1"
+      "versionName": "1.3.4",
+      "versionCode": 107,
+      "file": "sp.carplay.v1.3.4.107.apk",
+      "size": 2365866,
+      "sha256": "974821971ee562992d1d330eb14e575f9495fd3092debccb5fe77ad1b0708739"
     }
   ],
   "external": [
