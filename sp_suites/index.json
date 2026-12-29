@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T06:14:55Z",
+  "generated": "2026-12-29T07:45:01Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
@@ -14,11 +14,11 @@
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.77",
-      "versionCode": 724,
-      "file": "sp.baojun.kit.v1.5.77.724.apk",
-      "size": 4485917,
-      "sha256": "0c2285bc0f4633a3efd25f7c238f50e61377c67435b28bd88ab8c51facbbd062"
+      "versionName": "1.5.80",
+      "versionCode": 727,
+      "file": "sp.baojun.kit.v1.5.80.727.apk",
+      "size": 4481821,
+      "sha256": "77d29d41aa7765f73bfc9c1fb7cfcd9cddb4834da2404b01e09f65b45b6f0651"
     },
     {
       "package": "com.sp.files",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.63",
-      "versionCode": 277,
-      "file": "sp.map.v1.3.63.277.apk",
-      "size": 11727662,
-      "sha256": "7b2d18e9ab33c5ae0c4dd8fd636e460988458ad17c25d6af61f0629bed610d68"
+      "versionName": "1.3.67",
+      "versionCode": 281,
+      "file": "sp.map.v1.3.67.281.apk",
+      "size": 11801420,
+      "sha256": "980d39089d72765c5beffb4f1da4cac4f6a375696eab78e9930ec6d449d0f853"
     },
     {
       "package": "com.sp.media",
@@ -67,11 +67,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.55",
-    "build": 382,
+    "version": "1.5.58",
+    "build": 385,
     "file": "sp-broker.jar",
-    "size": 293272,
-    "sha256": "0118c15fe93aa9d0095c8d3fead4449aff1ecb6c9846d49cdce01a8d467beec3"
+    "size": 292664,
+    "sha256": "d03a53b9195a977994cacf45211bccc3e0b52a7bcf5d609dcff29d2a90155659"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
@@ -1150,11 +1150,11 @@
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.3.4",
-      "versionCode": 107,
-      "file": "sp.carplay.v1.3.4.107.apk",
+      "versionName": "1.3.5",
+      "versionCode": 108,
+      "file": "sp.carplay.v1.3.5.108.apk",
       "size": 2365866,
-      "sha256": "974821971ee562992d1d330eb14e575f9495fd3092debccb5fe77ad1b0708739"
+      "sha256": "4f8d4616d17a6c55a908f005b914bb84eae594fb895c0ae2e565c5032424abfa"
     }
   ],
   "external": [
