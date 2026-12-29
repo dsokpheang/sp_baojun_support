@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:45:01Z",
+  "generated": "2026-12-29T18:16:45Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
@@ -14,20 +14,20 @@
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.80",
-      "versionCode": 727,
-      "file": "sp.baojun.kit.v1.5.80.727.apk",
-      "size": 4481821,
-      "sha256": "77d29d41aa7765f73bfc9c1fb7cfcd9cddb4834da2404b01e09f65b45b6f0651"
+      "versionName": "1.5.98",
+      "versionCode": 745,
+      "file": "sp.baojun.kit.v1.5.98.745.apk",
+      "size": 4555619,
+      "sha256": "04da7511e368a16cd8165f2ea38e6a233185476cb174ade3a28669fd1cb53b14"
     },
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.11",
-      "versionCode": 77,
-      "file": "sp.files.v1.2.11.77.apk",
-      "size": 317114,
-      "sha256": "97a03b9dcd8d61351d5c27310dede26c3a8e8ee8902a0354f39e104cc55631a2"
+      "versionName": "1.2.12",
+      "versionCode": 78,
+      "file": "sp.files.v1.2.12.78.apk",
+      "size": 325306,
+      "sha256": "5beaa9260d5212c860c92fa9bdf3f207f15842e88aa96adb756fd3dda760ee4f"
     },
     {
       "package": "com.sp.kb",
@@ -50,11 +50,11 @@
     {
       "package": "com.sp.media",
       "label": "SP Media",
-      "versionName": "1.2.9",
-      "versionCode": 79,
-      "file": "sp.media.v1.2.9.79.apk",
-      "size": 1005965,
-      "sha256": "c4d97462c4abb56777cf6a8152320ecd084a88f2fb365687b1e4ea3f941ed592"
+      "versionName": "1.2.16",
+      "versionCode": 86,
+      "file": "sp.media.v1.2.16.86.apk",
+      "size": 1039148,
+      "sha256": "34384b2ee391a0184fda5cf5673b65d7f7d459aac2efa44f16f10bb73d60d7ae"
     },
     {
       "package": "com.sp.store",
@@ -67,11 +67,11 @@
     }
   ],
   "broker": {
-    "version": "1.5.58",
-    "build": 385,
+    "version": "1.5.64",
+    "build": 391,
     "file": "sp-broker.jar",
-    "size": 292664,
-    "sha256": "d03a53b9195a977994cacf45211bccc3e0b52a7bcf5d609dcff29d2a90155659"
+    "size": 296315,
+    "sha256": "6df968c70ff726a5a286b3d16734a7d050f52efd3763cab817bfb040faea6caa"
   },
   "tunnel": {
     "file": "cloudflared-arm64.gz",
