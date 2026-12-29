@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T01:52:19Z",
+  "generated": "2026-12-29T02:23:17Z",
   "apps": [
     {
       "package": "com.local.appdrawer",
@@ -14,11 +14,11 @@
     {
       "package": "com.sp.baojunkit",
       "label": "SP Baojun Kit",
-      "versionName": "1.5.71",
-      "versionCode": 718,
-      "file": "sp.baojun.kit.v1.5.71.718.apk",
-      "size": 4485917,
-      "sha256": "ac333a7822c4f166e3046820320874276064f594336e2ad070a5b3c4fca9b1f3"
+      "versionName": "1.5.75",
+      "versionCode": 722,
+      "file": "sp.baojun.kit.v1.5.75.722.apk",
+      "size": 4490013,
+      "sha256": "acb7c16ceebcbb74bce7de9f7195f39731d9a15718ae3f6d45a5aa012999e264"
     },
     {
       "package": "com.sp.files",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.60",
-      "versionCode": 274,
-      "file": "sp.map.v1.3.60.274.apk",
+      "versionName": "1.3.62",
+      "versionCode": 276,
+      "file": "sp.map.v1.3.62.276.apk",
       "size": 11727662,
-      "sha256": "3b9714d5f957504cb0a8a0128b438092cde1759c5c291d3e1afb3aba85c27618"
+      "sha256": "6b1cd35eea2fd5eadf022e50d54fa31e0480866ae510213c6f8cb1e3e293dea4"
     },
     {
       "package": "com.sp.media",
